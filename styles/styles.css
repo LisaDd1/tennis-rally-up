@@ -3,9 +3,81 @@
 /* ===== NEXT WRITE GLOBAL STYLES, THEN USE MEDIA QUERIES FOR LAYOUT/STYLE ADJUSTMENTS ===== */
 /* ===== STARTER CSS BELOW FOR body AND p IS JUST AN EXAMPLE... YOU MAY DELETE IT ===== */
 
+
+/* TennisRallyUp Homepage */
+
+/* Body */
 body {
-    background: magenta;
+  font-family: Arial, sans-serif;
+  background-color: #f5f7f2;
+  color: #243b2f;
+  margin: 0;
 }
-p {
-    font-size: 2em;
+
+/* Header */
+header {
+  background-color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 28px;
+  color: #315c45;
+}
+
+/* Navigation */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+nav a {
+  color: #315c45;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+nav a:hover {
+  color: #e58d54;
+}
+
+/* Homepage */
+.hero {
+  background-color: #dce8d8;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 35px;
+}
+
+/* Button */
+.button {
+  display: inline-block;
+  background-color: #315c45;
+  color: white;
+  padding: 15px 30px;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.button:hover {
+  background-color: #e58d54;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background-color: white;
+  padding: 20px;
+  font-size: 14px;
 }
