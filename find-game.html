@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Find a Game | TennisRallyUp</title>
+
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/styles.css">
+</head>
+
+<body>
+
+  <header class="member-header">
+
+  <h1>🎾 TennisRallyUp</h1>
+
+  <nav>
+    <a href="find-game.html">Find a Game</a>
+    <a href="post-game.html">Post a Game</a>
+    <a href="review.html">Review</a>
+    <a href="profile.html">My Profile</a>
+  </nav>
+
+  <a href="profile.html" class="user-profile">
+    <div class="avatar" id="avatar">U</div>
+<span id="username">User</span>
+  </a>
+
+</header>
+
+  <main>
+
+    <section class="game-banner">
+      <h2>Welcome Back!</h2>
+      <p>Ready for your next tennis game?</p>
+
+      <a href="post-game.html" class="button">
+        + Post a Game
+      </a>
+    </section>
+
+    <section class="game-layout">
+
+      <!-- Filters -->
+
+      <aside class="filters">
+        <h2>Filters</h2>
+
+        <label for="date">Date</label>
+        <input type="date" id="date">
+
+        <label for="time">Time</label>
+        <input type="time" id="time">
+
+        <label for="location">Location</label>
+        <input type="text" id="location"
+          placeholder="Enter location">
+
+        <label for="level">Tennis Level</label>
+        <select id="level">
+          <option>All Levels</option>
+          <option>Beginner</option>
+          <option>Intermediate</option>
+          <option>Advanced</option>
+          <option>Expert</option>
+        </select>
+
+        <label for="gender">Partner Gender</label>
+        <select id="gender">
+          <option>No Preference</option>
+          <option>Female</option>
+          <option>Male</option>
+        </select>
+
+        <button class="button">Apply Filters</button>
+      </aside>
+
+      <!-- Available Games -->
+
+      <section class="available-games">
+
+        <h2>Available Games</h2>
+
+        <article class="game-card">
+          <h3>🎾 Emily</h3>
+          <p>Saturday, November 28</p>
+          <p>2:00 PM - 4:00 PM</p>
+          <p>📍 Amory Playground</p>
+          <p>Level: Intermediate</p>
+          <p>Partner Preference: Female</p>
+          <button class="button">Match</button>
+        </article>
+
+        <article class="game-card">
+          <h3>🎾 James</h3>
+          <p>Sunday, November 29</p>
+          <p>10:00 AM - 12:00 PM</p>
+          <p>📍 Boston Common</p>
+          <p>Level: Advanced</p>
+          <p>Partner Preference: No Preference</p>
+          <button class="button">Match</button>
+        </article>
+
+        <article class="game-card">
+          <h3>🎾 Sarah</h3>
+          <p>Sunday, November 29</p>
+          <p>3:00 PM - 5:00 PM</p>
+          <p>📍 Magazine Beach</p>
+          <p>Level: Beginner</p>
+          <p>Partner Preference: No Preference</p>
+          <button class="button">Match</button>
+        </article>
+
+      </section>
+
+      <!-- Map -->
+
+      <aside class="map-view">
+        <h2>Map View</h2>
+        <p>Explore tennis courts in Boston.</p>
+      </aside>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 TennisRallyUp. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

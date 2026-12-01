@@ -1,0 +1,89 @@
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Post a Game | TennisRallyUp</title>
+
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/styles.css">
+</head>
+
+<header class="member-header">
+
+  <h1>🎾 TennisRallyUp</h1>
+
+  <nav>
+    <a href="find-game.html">Find a Game</a>
+    <a href="post-game.html">Post a Game</a>
+    <a href="review.html">Review</a>
+    <a href="profile.html">My Profile</a>
+  </nav>
+
+  <a href="profile.html" class="user-profile">
+    <div class="avatar" id="avatar">U</div>
+<span id="username">User</span>
+  </a>
+
+</header>
+
+
+<main class="post-page">
+
+  <section class="post-card">
+
+    <h2>🎾 Post a Game</h2>
+    <p>Find someone to rally with!</p>
+
+    <form action="find-game.html">
+
+      <label for="date">Date</label>
+      <input type="date" id="date" required>
+
+      <label for="start-time">Start Time</label>
+      <input type="time" id="start-time" required>
+
+      <label for="end-time">End Time</label>
+      <input type="time" id="end-time" required>
+
+      <label for="level">Tennis Level</label>
+      <select id="level" required>
+        <option value="">Select tennis level</option>
+        <option>Beginner</option>
+        <option>Intermediate</option>
+        <option>Advanced</option>
+        <option>Expert</option>
+      </select>
+
+      <label for="location">Court Location</label>
+      <input type="text" id="location"
+        placeholder="Enter tennis court location" required>
+
+      <label for="preference">Preferred Partner Gender</label>
+      <select id="preference">
+        <option>No Preference</option>
+        <option>Female</option>
+        <option>Male</option>
+      </select>
+
+      <label for="note">Additional Note (Optional)</label>
+      <textarea id="note"
+        placeholder="Tell your partner more about the game">
+      </textarea>
+
+      <button type="submit" class="button">
+        Post Game
+      </button>
+
+    </form>
+
+  </section>
+
+  <section class="location-card">
+    <h2>📍 Location View</h2>
+    <p>Explore tennis courts in Boston.</p>
+  </section>
+
+</main>
+<footer>
+    <p>&copy; 2026 TennisRallyUp. All rights reserved.</p>
+  </footer>
