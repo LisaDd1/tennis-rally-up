@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Review | TennisRallyUp</title>
+
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/styles.css">
+</head>
+
+<body>
+
+  <header class="dashboard-header">
+    <h1>🎾 TennisRallyUp</h1>
+
+    <nav>
+      <a href="find-game.html">Find a Game</a>
+      <a href="post-game.html">Post a Game</a>
+      <a href="review.html">Review</a>
+      <a href="profile.html">My Profile</a>
+    </nav>
+
+    <div class="user-profile">
+      <div class="avatar">U</div>
+      <span>User</span>
+    </div>
+  </header>
+
+  <main class="review-page">
+
+    <section class="post-card">
+
+      <h2>⭐ Review Your Game</h2>
+      <p>Share your tennis experience!</p>
+
+      <form action="find-game.html">
+
+        <label for="game-rating">Overall Game Experience</label>
+        <select id="game-rating" required>
+          <option value="">Select your rating</option>
+          <option>★★★★★ Excellent</option>
+          <option>★★★★ Good</option>
+          <option>★★★ Average</option>
+          <option>★★ Fair</option>
+          <option>★ Poor</option>
+        </select>
+
+        <label for="game-review">Game Review</label>
+        <textarea id="game-review"
+          placeholder="How was your overall experience?"></textarea>
+
+        <label for="court-rating">Court Rating</label>
+        <select id="court-rating" required>
+          <option value="">Select your rating</option>
+          <option>★★★★★ Excellent</option>
+          <option>★★★★ Good</option>
+          <option>★★★ Average</option>
+          <option>★★ Fair</option>
+          <option>★ Poor</option>
+        </select>
+
+        <label for="court-review">Court Review</label>
+        <textarea id="court-review"
+          placeholder="How were the court conditions and facilities?"></textarea>
+
+        <label for="partner-rating">Partner Rating</label>
+        <select id="partner-rating" required>
+          <option value="">Select your rating</option>
+          <option>★★★★★ Excellent</option>
+          <option>★★★★ Good</option>
+          <option>★★★ Average</option>
+          <option>★★ Fair</option>
+          <option>★ Poor</option>
+        </select>
+
+        <label for="partner-review">Partner Review</label>
+        <textarea id="partner-review"
+          placeholder="How was your experience with your tennis partner?"></textarea>
+
+        <button type="submit" class="button">
+          Submit Review
+        </button>
+
+      </form>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 TennisRallyUp. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
