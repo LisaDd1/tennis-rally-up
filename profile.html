@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>My Profile | TennisRallyUp</title>
+
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/styles.css">
+</head>
+
+<body>
+
+  <header class="dashboard-header">
+
+    <h1>🎾 TennisRallyUp</h1>
+
+    <nav>
+      <a href="find-game.html">Find a Game</a>
+      <a href="post-game.html">Post a Game</a>
+      <a href="review.html">Review</a>
+      <a href="profile.html">My Profile</a>
+    </nav>
+
+    <div class="user-profile">
+      <div class="avatar">U</div>
+      <span>User</span>
+    </div>
+
+  </header>
+
+  <main class="profile-page">
+
+    <section class="profile-card">
+
+      <div class="profile-avatar">U</div>
+
+      <h2>My Profile</h2>
+      <p>Manage your tennis profile</p>
+
+      <form>
+
+        <label for="nickname">Nickname</label>
+        <input type="text" id="nickname" placeholder="Your nickname">
+
+        <label for="gender">Gender</label>
+        <select id="gender">
+          <option>Select your gender</option>
+          <option>Female</option>
+          <option>Male</option>
+          <option>Prefer not to say</option>
+        </select>
+
+        <label for="age">Age</label>
+        <input type="number" id="age" placeholder="Your age">
+
+        <label for="level">Tennis Level</label>
+        <select id="level">
+          <option>Select tennis level</option>
+          <option>Beginner</option>
+          <option>Intermediate</option>
+          <option>Advanced</option>
+        </select>
+
+        <button type="submit" class="button">
+          Save Profile
+        </button>
+
+      </form>
+
+    </section>
+
+    <section class="profile-history">
+
+      <div class="history-card">
+        <h2>🎾 My Games</h2>
+        <p>No upcoming games yet.</p>
+        <a href="find-game.html" class="button">Find a Game</a>
+      </div>
+
+      <div class="history-card">
+        <h2>⭐ My Reviews</h2>
+        <p>No reviews yet.</p>
+        <a href="review.html" class="button">Write a Review</a>
+      </div>
+
+      <a href="login.html" class="button">Log Out</a>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 TennisRallyUp. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
