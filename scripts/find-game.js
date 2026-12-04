@@ -5,6 +5,8 @@ const gameData = [
     name: "Emily",
     date: "2026-11-28",
     time: "2:00 PM - 4:00 PM",
+    startTime: "14:00",
+    endTime: "16:00",
     location: "Amory Playground",
     level: "Intermediate",
     preference: "Female"
@@ -13,6 +15,8 @@ const gameData = [
     name: "James",
     date: "2026-11-29",
     time: "10:00 AM - 12:00 PM",
+    startTime: "10:00",
+    endTime: "12:00",
     location: "Boston Common",
     level: "Advanced",
     preference: "No Preference"
@@ -21,120 +25,79 @@ const gameData = [
     name: "Sarah",
     date: "2026-11-29",
     time: "3:00 PM - 5:00 PM",
+    startTime: "15:00",
+    endTime: "17:00",    
     location: "Magazine Beach",
     level: "Beginner",
-    preference: "Male"
+    preference: "No Preference"
   }
 ];
 
 console.log(gameData);
 
-// Emily
-const matchbtn = document.getElementById("match-btn");
-const gamecard = document.getElementById("game-card1");
-
-matchbtn.addEventListener("click", matchGame);
-
-function matchGame() {
-  matchbtn.textContent = "✓ Matched!";
-
-  setTimeout(fadeGame, 1000);
-}
-
-function fadeGame() {
-  gamecard.style.opacity = "0";
-
-  setTimeout(hideGame, 800);
-}
-
-function hideGame() {
-  gamecard.style.display = "none";
-}
-// James
-const matchbtn2 = document.getElementById("match-btn2");
-const gamecard2 = document.getElementById("game-card2");
-
-matchbtn2.addEventListener("click", matchGame2);
-
-function matchGame2() {
-  matchbtn2.textContent = "✓ Matched!";
-  setTimeout(fadeGame2, 1000);
-}
-
-function fadeGame2() {
-  gamecard2.style.opacity = "0";
-  setTimeout(hideGame2, 800);
-}
-
-function hideGame2() {
-  gamecard2.style.display = "none";
-}
-
-// Sarah
-const matchbtn3 = document.getElementById("match-btn3");
-const gamecard3 = document.getElementById("game-card3");
-
-matchbtn3.addEventListener("click", matchGame3);
-
-function matchGame3() {
-  matchbtn3.textContent = "✓ Matched!";
-  setTimeout(fadeGame3, 1000);
-}
-
-function fadeGame3() {
-  gamecard3.style.opacity = "0";
-  setTimeout(hideGame3, 800);
-}
-
-function hideGame3() {
-  gamecard3.style.display = "none";
-}
-
-// Filters
+const gameList = document.getElementById("game-list");
 
 const filterbtn = document.getElementById("filter-btn");
 const level = document.getElementById("level");
 const locationInput = document.getElementById("location");
 const date = document.getElementById("date");
+const time = document.getElementById("time");
 
+gameData.forEach(function(game) {
+
+  const card = document.createElement("article");
+
+  card.className = "game-card";
+
+  card.innerHTML = `
+    <h3>🎾 ${game.name}</h3>
+    <p>${game.date}</p>
+    <p>${game.time}</p>
+    <p>📍 ${game.location}</p>
+    <p>Level: ${game.level}</p>
+    <p>Partner Preference: ${game.preference}</p>
+  `;
+
+  const matchbtn = document.createElement("button");
+
+  matchbtn.className = "button";
+  matchbtn.textContent = "Match";
+
+  card.appendChild(matchbtn);
+  gameList.appendChild(card);
+
+  matchbtn.addEventListener("click", matchGame);
+
+  function matchGame() {
+    matchbtn.textContent = "✓ Matched!";
+    setTimeout(fadeGame, 1000);
+  }
+
+  function fadeGame() {
+    card.style.opacity = "0";
+    setTimeout(hideGame, 800);
+  }
+
+  function hideGame() {
+    card.style.display = "none";
+  }
 filterbtn.addEventListener("click", filterGames);
 
 function filterGames() {
 
-  // Emily
-  if ((level.value == "All Levels" || level.value == "Intermediate") &&
-      (locationInput.value == "" || locationInput.value == "Amory Playground")) {
-    gamecard.style.display = "";
+  if ((level.value == "All Levels" || level.value == game.level) &&
+    (locationInput.value == "" || locationInput.value == game.location) &&
+    (date.value == "" || date.value == game.date) &&
+    (time.value == "" || (time.value >= game.startTime && time.value <= game.endTime)) &&
+    matchbtn.textContent == "Match") {
+
+    card.style.display = "";
+
   } else {
-    gamecard.style.display = "none";
+
+    card.style.display = "none";
+
   }
 
-  // James
-  if ((level.value == "All Levels" || level.value == "Advanced") &&
-      (locationInput.value == "" || locationInput.value == "Boston Common")) {
-    gamecard2.style.display = "";
-  } else {
-    gamecard2.style.display = "none";
-  }
-
-  // Sarah
-  if ((level.value == "All Levels" || level.value == "Beginner") &&
-      (locationInput.value == "" || locationInput.value == "Magazine Beach")) {
-    gamecard3.style.display = "";
-  } else {
-    gamecard3.style.display = "none";
-  }
-
-  // Keep matched games hidden
-  if (gamecard.style.opacity == "0") {
-    gamecard.style.display = "none";
-  }
-
-  if (gamecard2.style.opacity == "0") {
-    gamecard2.style.display = "none";
-  }
-
-  if (gamecard3.style.opacity == "0") {
-    gamecard3.style.display = "none";
-  }
 }
+});
