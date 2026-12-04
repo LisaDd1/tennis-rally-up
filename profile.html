@@ -40,7 +40,7 @@
       <h2>My Profile</h2>
       <p>Manage your tennis profile</p>
 
-      <form>
+      <form id="profile-form">
 
         <label for="nickname">Nickname</label>
         <input type="text" id="nickname" placeholder="Your nickname">
@@ -157,6 +157,27 @@
   </div>
 
 </div>
+
+<div class="confirm-overlay" id="profile-overlay">
+
+    <div class="confirm-box">
+
+        <div class="confirm-icon">🎾</div>
+
+        <h2>Profile Updated!</h2>
+
+        <p>Thank you for updating your profile!</p>
+
+        <p>See you on the court!</p>
+
+        <button class="button" id="profile-ok-btn">
+            Got it!
+        </button>
+
+    </div>
+
+</div>
+
   <script src="scripts/profile.js"></script>
 
 </body>

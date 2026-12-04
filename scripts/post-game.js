@@ -1,4 +1,5 @@
 const postForm = document.getElementById("post-form");
+const nickname = document.getElementById("nickname");
 
 const date = document.getElementById("date");
 const startTime = document.getElementById("start-time");
@@ -15,7 +16,7 @@ function postGame(event) {
   event.preventDefault();
 
   const newGame = {
-    name: "User",
+    name: nickname.value,
     date: date.value,
     time: startTime.value + " - " + endTime.value,
     startTime: startTime.value,

@@ -166,3 +166,19 @@ function confirmCancel() {
   window.location.href = "profile.html";
 
 }
+const profileForm = document.getElementById("profile-form");
+const profileOverlay = document.getElementById("profile-overlay");
+const profileOkBtn = document.getElementById("profile-ok-btn");
+
+profileForm.addEventListener("submit", saveProfile);
+
+function saveProfile(event) {
+    event.preventDefault();
+    profileOverlay.style.display = "flex";
+}
+
+profileOkBtn.addEventListener("click", closeProfile);
+
+function closeProfile() {
+    profileOverlay.style.display = "none";
+}
