@@ -33,6 +33,15 @@ const gameData = [
   }
 ];
 
+const savedGames = JSON.parse(localStorage.getItem("savedGames"));
+
+if (savedGames != null) {
+
+  savedGames.forEach(function(game) {
+    gameData.push(game);
+  });
+
+}
 console.log(gameData);
 
 const gameList = document.getElementById("game-list");
@@ -42,6 +51,7 @@ const level = document.getElementById("level");
 const locationInput = document.getElementById("location");
 const date = document.getElementById("date");
 const time = document.getElementById("time");
+const gender = document.getElementById("gender");
 
 gameData.forEach(function(game) {
 
@@ -85,10 +95,11 @@ filterbtn.addEventListener("click", filterGames);
 
 function filterGames() {
 
-  if ((level.value == "All Levels" || level.value == game.level) &&
+if ((level.value == "All Levels" || level.value == game.level) &&
     (locationInput.value == "" || locationInput.value == game.location) &&
     (date.value == "" || date.value == game.date) &&
     (time.value == "" || (time.value >= game.startTime && time.value <= game.endTime)) &&
+    (gender.value == "No Preference" || gender.value == game.preference || game.preference == "No Preference") &&
     matchbtn.textContent == "Match") {
 
     card.style.display = "";

@@ -1,0 +1,42 @@
+const postForm = document.getElementById("post-form");
+
+const date = document.getElementById("date");
+const startTime = document.getElementById("start-time");
+const endTime = document.getElementById("end-time");
+const level = document.getElementById("level");
+const locationInput = document.getElementById("location");
+const preference = document.getElementById("preference");
+const note = document.getElementById("note");
+
+postForm.addEventListener("submit", postGame);
+
+function postGame(event) {
+
+  event.preventDefault();
+
+  const newGame = {
+    name: "User",
+    date: date.value,
+    time: startTime.value + " - " + endTime.value,
+    startTime: startTime.value,
+    endTime: endTime.value,
+    location: locationInput.value,
+    level: level.value,
+    preference: preference.value,
+    note: note.value
+  };
+
+  console.log(newGame);
+
+  let savedGames = JSON.parse(localStorage.getItem("savedGames"));
+
+if (savedGames == null) {
+  savedGames = [];
+}
+
+savedGames.push(newGame);
+
+localStorage.setItem("savedGames", JSON.stringify(savedGames));
+
+window.location.href = "find-game.html";
+}
