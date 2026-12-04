@@ -30,6 +30,32 @@ if (savedGames != null && savedGames.length > 0) {
       card.appendChild(p);
     });
 
+const cancelBtn = document.createElement("button");
+
+cancelBtn.className = "button";
+cancelBtn.textContent = "Cancel Game";
+
+card.appendChild(cancelBtn);
+
+cancelBtn.addEventListener("click", cancelGame);
+
+function cancelGame() {
+
+  const remainingGames = [];
+
+  savedGames.forEach(function(item) {
+
+    if (item != game) {
+      remainingGames.push(item);
+    }
+
+  });
+
+  localStorage.setItem("savedGames", JSON.stringify(remainingGames));
+
+  window.location.href = "profile.html";
+
+}
     myGames.appendChild(card);
 
   });

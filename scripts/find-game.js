@@ -53,6 +53,12 @@ const date = document.getElementById("date");
 const time = document.getElementById("time");
 const gender = document.getElementById("gender");
 
+let matchedGames = JSON.parse(localStorage.getItem("matchedGames"));
+
+if (matchedGames == null) {
+  matchedGames = [];
+}
+
 gameData.forEach(function(game) {
 
   const card = document.createElement("article");
@@ -75,13 +81,39 @@ gameData.forEach(function(game) {
 
   card.appendChild(matchbtn);
   gameList.appendChild(card);
+  
+  matchedGames.forEach(function(matchedGame) {
+
+  if (JSON.stringify(matchedGame) == JSON.stringify(game)) {
+
+    matchbtn.textContent = "✓ Matched!";
+    card.style.display = "none";
+
+  }
+
+});
 
   matchbtn.addEventListener("click", matchGame);
 
   function matchGame() {
+
+  if (matchbtn.textContent == "Match") {
+
+    let matchedGames = JSON.parse(localStorage.getItem("matchedGames"));
+
+    if (matchedGames == null) {
+      matchedGames = [];
+    }
+
+    matchedGames.push(game);
+
+    localStorage.setItem("matchedGames", JSON.stringify(matchedGames));
+
     matchbtn.textContent = "✓ Matched!";
     setTimeout(fadeGame, 1000);
+
   }
+}
 
   function fadeGame() {
     card.style.opacity = "0";
