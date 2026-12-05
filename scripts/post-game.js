@@ -8,6 +8,7 @@ const level = document.getElementById("level");
 const locationInput = document.getElementById("location");
 const preference = document.getElementById("preference");
 const note = document.getElementById("note");
+const area = document.getElementById("area");
 
 postForm.addEventListener("submit", postGame);
 
@@ -24,7 +25,8 @@ function postGame(event) {
     location: locationInput.value,
     level: level.value,
     preference: preference.value,
-    note: note.value
+    note: note.value,
+    area: area.value,
   };
 
   console.log(newGame);

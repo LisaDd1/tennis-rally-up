@@ -8,6 +8,7 @@ const gameData = [
     startTime: "14:00",
     endTime: "16:00",
     location: "Amory Playground",
+    area: "Brookline",
     level: "Intermediate",
     preference: "Female"
   },
@@ -18,6 +19,7 @@ const gameData = [
     startTime: "10:00",
     endTime: "12:00",
     location: "Boston Common",
+    area: "Downtown Boston",
     level: "Advanced",
     preference: "No Preference"
   },
@@ -28,6 +30,7 @@ const gameData = [
     startTime: "15:00",
     endTime: "17:00",    
     location: "Magazine Beach",
+    area: "Cambridge",
     level: "Beginner",
     preference: "No Preference"
   }
@@ -70,6 +73,7 @@ gameData.forEach(function(game) {
     <p>${game.date}</p>
     <p>${game.time}</p>
     <p>📍 ${game.location}</p>
+    <p>Area: ${game.area}</p>
     <p>Level: ${game.level}</p>
     <p>Partner Preference: ${game.preference}</p>
   `;
@@ -81,7 +85,7 @@ gameData.forEach(function(game) {
 
   card.appendChild(matchbtn);
   gameList.appendChild(card);
-  
+
   matchedGames.forEach(function(matchedGame) {
 
   if (JSON.stringify(matchedGame) == JSON.stringify(game)) {
@@ -128,7 +132,7 @@ filterbtn.addEventListener("click", filterGames);
 function filterGames() {
 
 if ((level.value == "All Levels" || level.value == game.level) &&
-    (locationInput.value == "" || locationInput.value == game.location) &&
+    (locationInput.value == "All Areas" || locationInput.value == game.area) &&
     (date.value == "" || date.value == game.date) &&
     (time.value == "" || (time.value >= game.startTime && time.value <= game.endTime)) &&
     (gender.value == "No Preference" || gender.value == game.preference || game.preference == "No Preference") &&
@@ -144,3 +148,18 @@ if ((level.value == "All Levels" || level.value == game.level) &&
 
 }
 });
+
+// Clear Filters
+const clearbtn = document.getElementById("clear-btn");
+
+clearbtn.addEventListener("click", clearFilters);
+
+function clearFilters() {
+  date.value = "";
+  time.value = "";
+  locationInput.value = "All Areas";
+  level.value = "All Levels";
+  gender.value = "No Preference";
+
+  filterbtn.click();
+}

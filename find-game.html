@@ -55,8 +55,18 @@
         <input type="time" id="time">
 
         <label for="location">Location</label>
-        <input type="text" id="location"
-          placeholder="Enter location">
+        <select id="location">
+    <option>All Areas</option>
+    <option>Allston / Brighton</option>
+    <option>Back Bay</option>
+    <option>Brookline</option>
+    <option>Cambridge</option>
+    <option>Downtown Boston</option>
+    <option>Fenway / Kenmore</option>
+    <option>South Boston</option>
+    <option>South End</option>
+    <option>Somerville</option>
+        </select>
 
         <label for="level">Tennis Level</label>
         <select id="level">
@@ -75,6 +85,8 @@
         </select>
 
         <button class="button" id="filter-btn">Apply Filters</button>
+        <button class="clear-button" id="clear-btn">Clear Filters</button>
+
       </aside>
 
       <!-- Available Games -->
@@ -88,6 +100,19 @@
       <aside class="map-view">
         <h2>Map View</h2>
         <p>Explore tennis courts in Boston.</p>
+
+        <div class="map-container">
+    <iframe
+        src="https://www.google.com/maps/d/embed?mid=1rGCTMUlgxEQTQZAN21BdWENcbujsHjQ&ehbc=2E312F"
+        width="100%"
+        height="510"
+        title="Boston Tennis Courts">
+    </iframe>
+</div>
+
+<a href="https://www.google.com/maps/d/viewer?mid=1rGCTMUlgxEQTQZAN21BdWENcbujsHjQ" target="_blank">
+    View Larger Map
+</a>
       </aside>
 
     </section>
