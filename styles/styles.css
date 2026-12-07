@@ -692,3 +692,8 @@ footer {
 .profile-page .game-card p {
   margin: 6px 0;
 }
+.my-game-panel {
+  width: 450px;
+  max-width: 100%;
+  box-sizing: border-box;
+}
