@@ -3,7 +3,7 @@
 const gameData = [
   {
     name: "Emily",
-    date: "2026-11-28",
+    date: "2026-12-09",
     time: "2:00 PM - 4:00 PM",
     startTime: "14:00",
     endTime: "16:00",
@@ -14,7 +14,7 @@ const gameData = [
   },
   {
     name: "James",
-    date: "2026-11-29",
+    date: "2026-12-18",
     time: "10:00 AM - 12:00 PM",
     startTime: "10:00",
     endTime: "12:00",
@@ -25,7 +25,7 @@ const gameData = [
   },
   {
     name: "Sarah",
-    date: "2026-11-29",
+    date: "2026-12-23",
     time: "3:00 PM - 5:00 PM",
     startTime: "15:00",
     endTime: "17:00",    
