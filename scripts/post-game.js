@@ -1,6 +1,5 @@
 const postForm = document.getElementById("post-form");
 const nickname = document.getElementById("nickname");
-
 const date = document.getElementById("date");
 const startTime = document.getElementById("start-time");
 const endTime = document.getElementById("end-time");
@@ -45,6 +44,5 @@ if (savedGames == null) {
 savedGames.push(newGame);
 
 localStorage.setItem("savedGames", JSON.stringify(savedGames));
-
 postOverlay.style.display = "flex";
 }
