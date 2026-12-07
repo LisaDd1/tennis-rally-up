@@ -25,7 +25,6 @@ if (savedGames != null && savedGames.length > 0) {
     card.className = "game-card";
 
     const heading = document.createElement("h3");
-    heading.textContent = "🎾 My Posted Game";
     card.appendChild(heading);
 
     const details = [
