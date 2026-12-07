@@ -9,6 +9,8 @@ const locationInput = document.getElementById("location");
 const preference = document.getElementById("preference");
 const note = document.getElementById("note");
 const area = document.getElementById("area");
+const courtType = document.getElementById("court-type");
+const courtFee = document.getElementById("court-fee");
 
 postForm.addEventListener("submit", postGame);
 
@@ -27,6 +29,8 @@ function postGame(event) {
     preference: preference.value,
     note: note.value,
     area: area.value,
+    courtType: courtType.value,
+    courtFee: courtFee.value,
   };
 
   console.log(newGame);
