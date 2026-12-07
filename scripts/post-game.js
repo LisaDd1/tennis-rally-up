@@ -11,6 +11,7 @@ const note = document.getElementById("note");
 const area = document.getElementById("area");
 const courtType = document.getElementById("court-type");
 const courtFee = document.getElementById("court-fee");
+const postOverlay = document.getElementById("post-overlay");
 
 postForm.addEventListener("submit", postGame);
 
@@ -45,5 +46,5 @@ savedGames.push(newGame);
 
 localStorage.setItem("savedGames", JSON.stringify(savedGames));
 
-window.location.href = "find-game.html";
+postOverlay.style.display = "flex";
 }

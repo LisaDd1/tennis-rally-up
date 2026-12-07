@@ -10,7 +10,7 @@ const gameData = [
     location: "Amory Playground",
     area: "Brookline",
     courtType: "Outdoor",
-    courtFee: "Free",
+    courtFee: "Paid",
     level: "Intermediate",
     preference: "Female"
   },
