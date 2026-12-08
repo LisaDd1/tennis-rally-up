@@ -617,3 +617,106 @@ body {
 .filter-row select {
   width: 100%;
 }
+@media (max-width: 600px) {
+  .member-header {
+    flex-direction: column;
+    padding: 15px 10px;
+    gap: 12px;
+  }
+
+  .member-header h1 {
+    font-size: 23px;
+    margin: 0;
+  }
+
+  .member-header nav {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 5px;
+  }
+
+  .member-header nav a {
+    font-size: 13px;
+    text-align: center;
+  }
+}
+@media (max-width: 600px) {
+  .hero {
+    padding: 40px 20px;
+  }
+
+  .hero h2 {
+    font-size: 26px;
+  }
+
+  .hero p {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .game-banner {
+    padding: 25px 15px;
+  }
+
+  .game-banner h2 {
+    font-size: 24px;
+  }
+
+  .game-banner p {
+    font-size: 15px;
+  }
+}
+@media (max-width: 600px) {
+  .post-card input,
+  .post-card select,
+  .post-card textarea,
+  .filters input,
+  .filters select {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    font-size: 16px;
+    background-color: white;
+    display: block;
+  }
+
+  .post-card input,
+  .filters input {
+    appearance: none;
+    -webkit-appearance: none;
+    min-height: 44px;
+  }
+}
+@media (max-width: 600px) {
+  .post-page,
+  .review-page,
+  .profile-page {
+    padding: 15px;
+    gap: 15px;
+  }
+
+  .post-card,
+  .location-card,
+  .profile-history {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .post-card,
+  .location-card,
+  .filters,
+  .game-card,
+  .map-view,
+  .history-card {
+    padding: 15px;
+    border-radius: 12px;
+  }
+
+  .game-layout {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding: 15px;
+  }
+}
