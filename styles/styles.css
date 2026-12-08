@@ -490,7 +490,7 @@ footer {
 
 .map-container iframe {
     border: none;
-    margin-top: -60px;
+    margin-top: -70px;
 }
 
 .clear-button {
@@ -719,4 +719,10 @@ body {
     gap: 15px;
     padding: 15px;
   }
+}
+
+footer a {
+  color: #315c45;
+  font-size: 14px;
+  text-decoration: underline;
 }
